@@ -1,0 +1,176 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Assignment C#\\ASSY3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7F2BE180-8985-49A9-BE7F-E4482DAEC499}|ASSY3\\ASSY3.csproj|D:\\Assignment C#\\ASSY3\\assy3\\allfrm\\frminsertuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F2BE180-8985-49A9-BE7F-E4482DAEC499}|ASSY3\\ASSY3.csproj|solutionrelative:assy3\\allfrm\\frminsertuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F2BE180-8985-49A9-BE7F-E4482DAEC499}|ASSY3\\ASSY3.csproj|D:\\Assignment C#\\ASSY3\\assy3\\allfrm\\frminsertuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7F2BE180-8985-49A9-BE7F-E4482DAEC499}|ASSY3\\ASSY3.csproj|solutionrelative:assy3\\allfrm\\frminsertuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F2BE180-8985-49A9-BE7F-E4482DAEC499}|ASSY3\\ASSY3.csproj|D:\\Assignment C#\\ASSY3\\assy3\\allfrm\\frmhotelmanagementsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7F2BE180-8985-49A9-BE7F-E4482DAEC499}|ASSY3\\ASSY3.csproj|solutionrelative:assy3\\allfrm\\frmhotelmanagementsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F2BE180-8985-49A9-BE7F-E4482DAEC499}|ASSY3\\ASSY3.csproj|D:\\Assignment C#\\ASSY3\\assy3\\allfrm\\frmhotelmanagementsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F2BE180-8985-49A9-BE7F-E4482DAEC499}|ASSY3\\ASSY3.csproj|solutionrelative:assy3\\allfrm\\frmhotelmanagementsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F2BE180-8985-49A9-BE7F-E4482DAEC499}|ASSY3\\ASSY3.csproj|D:\\Assignment C#\\ASSY3\\assy3\\allfrm\\frmsplashscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7F2BE180-8985-49A9-BE7F-E4482DAEC499}|ASSY3\\ASSY3.csproj|solutionrelative:assy3\\allfrm\\frmsplashscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F2BE180-8985-49A9-BE7F-E4482DAEC499}|ASSY3\\ASSY3.csproj|d:\\assignment c#\\assy3\\assy3\\allfrm\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F2BE180-8985-49A9-BE7F-E4482DAEC499}|ASSY3\\ASSY3.csproj|solutionrelative:assy3\\allfrm\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F2BE180-8985-49A9-BE7F-E4482DAEC499}|ASSY3\\ASSY3.csproj|D:\\Assignment C#\\ASSY3\\assy3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F2BE180-8985-49A9-BE7F-E4482DAEC499}|ASSY3\\ASSY3.csproj|solutionrelative:assy3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F2BE180-8985-49A9-BE7F-E4482DAEC499}|ASSY3\\ASSY3.csproj|D:\\Assignment C#\\ASSY3\\assy3\\allfrm\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7F2BE180-8985-49A9-BE7F-E4482DAEC499}|ASSY3\\ASSY3.csproj|solutionrelative:assy3\\allfrm\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F2BE180-8985-49A9-BE7F-E4482DAEC499}|ASSY3\\ASSY3.csproj|D:\\Assignment C#\\ASSY3\\assy3\\allfrm\\frmsplashscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F2BE180-8985-49A9-BE7F-E4482DAEC499}|ASSY3\\ASSY3.csproj|solutionrelative:assy3\\allfrm\\frmsplashscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Assignment C#\\ASSY3\\ASSY3\\Program.cs",
+              "RelativeDocumentMoniker": "ASSY3\\Program.cs",
+              "ToolTip": "D:\\Assignment C#\\ASSY3\\ASSY3\\Program.cs",
+              "RelativeToolTip": "ASSY3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T12:27:56.579Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmsplashscreen.cs",
+              "DocumentMoniker": "D:\\Assignment C#\\ASSY3\\ASSY3\\allfrm\\frmsplashscreen.cs",
+              "RelativeDocumentMoniker": "ASSY3\\allfrm\\frmsplashscreen.cs",
+              "ToolTip": "D:\\Assignment C#\\ASSY3\\ASSY3\\allfrm\\frmsplashscreen.cs",
+              "RelativeToolTip": "ASSY3\\allfrm\\frmsplashscreen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T14:33:10.532Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmsplashscreen.cs [Design]",
+              "DocumentMoniker": "D:\\Assignment C#\\ASSY3\\ASSY3\\allfrm\\frmsplashscreen.cs",
+              "RelativeDocumentMoniker": "ASSY3\\allfrm\\frmsplashscreen.cs",
+              "ToolTip": "D:\\Assignment C#\\ASSY3\\ASSY3\\allfrm\\frmsplashscreen.cs [Design]",
+              "RelativeToolTip": "ASSY3\\allfrm\\frmsplashscreen.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T14:33:00.636Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmlogin.cs",
+              "DocumentMoniker": "D:\\Assignment C#\\ASSY3\\ASSY3\\allfrm\\frmlogin.cs",
+              "RelativeDocumentMoniker": "ASSY3\\allfrm\\frmlogin.cs",
+              "ToolTip": "D:\\Assignment C#\\ASSY3\\ASSY3\\allfrm\\frmlogin.cs",
+              "RelativeToolTip": "ASSY3\\allfrm\\frmlogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T15:14:39.577Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmlogin.cs [Design]",
+              "DocumentMoniker": "D:\\Assignment C#\\ASSY3\\ASSY3\\allfrm\\frmlogin.cs",
+              "RelativeDocumentMoniker": "ASSY3\\allfrm\\frmlogin.cs",
+              "ToolTip": "D:\\Assignment C#\\ASSY3\\ASSY3\\allfrm\\frmlogin.cs [Design]",
+              "RelativeToolTip": "ASSY3\\allfrm\\frmlogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T14:33:50.02Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmhotelmanagementsystem.cs",
+              "DocumentMoniker": "D:\\Assignment C#\\ASSY3\\ASSY3\\allfrm\\frmhotelmanagementsystem.cs",
+              "RelativeDocumentMoniker": "ASSY3\\allfrm\\frmhotelmanagementsystem.cs",
+              "ToolTip": "D:\\Assignment C#\\ASSY3\\ASSY3\\allfrm\\frmhotelmanagementsystem.cs",
+              "RelativeToolTip": "ASSY3\\allfrm\\frmhotelmanagementsystem.cs",
+              "ViewState": "AgIAADEBAAAAAAAAAAAUwDcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:14:12.996Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmhotelmanagementsystem.cs [Design]",
+              "DocumentMoniker": "D:\\Assignment C#\\ASSY3\\ASSY3\\allfrm\\frmhotelmanagementsystem.cs",
+              "RelativeDocumentMoniker": "ASSY3\\allfrm\\frmhotelmanagementsystem.cs",
+              "ToolTip": "D:\\Assignment C#\\ASSY3\\ASSY3\\allfrm\\frmhotelmanagementsystem.cs [Design]",
+              "RelativeToolTip": "ASSY3\\allfrm\\frmhotelmanagementsystem.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T04:21:53.257Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frminsertuser.cs",
+              "DocumentMoniker": "D:\\Assignment C#\\ASSY3\\ASSY3\\allfrm\\frminsertuser.cs",
+              "RelativeDocumentMoniker": "ASSY3\\allfrm\\frminsertuser.cs",
+              "ToolTip": "D:\\Assignment C#\\ASSY3\\ASSY3\\allfrm\\frminsertuser.cs",
+              "RelativeToolTip": "ASSY3\\allfrm\\frminsertuser.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAowMcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T09:53:48.836Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frminsertuser.cs [Design]",
+              "DocumentMoniker": "D:\\Assignment C#\\ASSY3\\ASSY3\\allfrm\\frminsertuser.cs",
+              "RelativeDocumentMoniker": "ASSY3\\allfrm\\frminsertuser.cs",
+              "ToolTip": "D:\\Assignment C#\\ASSY3\\ASSY3\\allfrm\\frminsertuser.cs [Design]",
+              "RelativeToolTip": "ASSY3\\allfrm\\frminsertuser.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T06:24:40.322Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
